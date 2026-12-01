@@ -6,7 +6,7 @@
     "node": ">=22.18"
   },
   "scripts": {
-    "start": "node src/main.ts",
+    "start": "node init && node src/main.ts",
     "test": "node --import ./src/json-modules.ts --test --test-concurrency=1 test/*.test.ts",
     "typecheck": "tsc --noEmit -p tsconfig.json"
   },

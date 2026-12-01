@@ -8,8 +8,6 @@ docs/superpowers/
 
 docs/specs/
 docs/plans/
-.env
-.env.*
 !.env.example
 !.env.personal.example
 # Per-Bot egress proxies. Carries credentials in the URL, like .env does.
@@ -62,3 +60,4 @@ extension/**/*.pem
 
 # The folder scripts/start.sh mounts into the server's container for a model sign-in file.
 .openbot/
+config.bat
